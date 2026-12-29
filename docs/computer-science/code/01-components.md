@@ -1,6 +1,6 @@
-# Закупки компонентов
+# Список покупок
 
-Все микросхемы: семейство 74HC, корпус DIP/PDIP для макетной платы.
+Все микросхемы: семейство 74HC от Texas Instruments в корпусе DIP/PDIP для макетной платы.
 
 ## Этап 1. Логика и арифметика
 
@@ -8,12 +8,12 @@
 
 | Микросхема                                                                                                   | Кол-во | Назначение                       | Статус     |
 |--------------------------------------------------------------------------------------------------------------|-------:|----------------------------------|------------|
-| [74HC00](https://www.chipdip.ru/product/sn74hc00n-chetyre-logicheskih-elementa-texas-instruments-939937974)  |      4 | 4 элемента NAND (И-НЕ)           | ⬜ Заказано |
-| [74HC02](https://www.chipdip.ru/product/sn74hc02n-chetyre-logicheskih-elementa-texas-instruments-947124325)  |      3 | 4 элемента NOR (ИЛИ-НЕ)          | ⬜ Заказано |
-| [74HC04](https://www.chipdip.ru/product/sn74hc04n-logicheskaya-is-funktsiya-6ne-texas-instruments-74526200)  |      3 | 6 инверторов NOT (НЕ)            | ⬜ Заказано |
-| [74HC08](https://www.chipdip.ru/product/sn74hc08n-logicheskaya-is-funktsiya-2i-texas-instruments-44936455)   |      5 | 4 элемента AND (И)               | ⬜ Заказано |
-| [74HC32](https://www.chipdip.ru/product/sn74hc32n-chetyre-logicheskih-elementa-2ili-texas-instruments-56152) |      3 | 4 элемента OR (ИЛИ)              | ⬜ Заказано |
-| [74HC86](https://www.chipdip.ru/product/sn74hc86n-chetyre-2-h-vhodovyh-logicheskih-texas-instruments-13451)  |      5 | 4 элемента XOR (исключающее ИЛИ) | ⬜ Заказано |
+| [74HC00](https://www.chipdip.ru/product/sn74hc00n-chetyre-logicheskih-elementa-texas-instruments-939937974)  |      4 | 4 элемента NAND (И-НЕ)           | ✅ Приехало |
+| [74HC02](https://www.chipdip.ru/product/sn74hc02n-chetyre-logicheskih-elementa-texas-instruments-947124325)  |      3 | 4 элемента NOR (ИЛИ-НЕ)          | ✅ Приехало |
+| [74HC04](https://www.chipdip.ru/product/sn74hc04n-logicheskaya-is-funktsiya-6ne-texas-instruments-74526200)  |      3 | 6 инверторов NOT (НЕ)            | ✅ Приехало |
+| [74HC08](https://www.chipdip.ru/product/sn74hc08n-logicheskaya-is-funktsiya-2i-texas-instruments-44936455)   |      5 | 4 элемента AND (И)               | ✅ Приехало |
+| [74HC32](https://www.chipdip.ru/product/sn74hc32n-chetyre-logicheskih-elementa-2ili-texas-instruments-56152) |      3 | 4 элемента OR (ИЛИ)              | ✅ Приехало |
+| [74HC86](https://www.chipdip.ru/product/sn74hc86n-chetyre-2-h-vhodovyh-logicheskih-texas-instruments-13451)  |      5 | 4 элемента XOR (исключающее ИЛИ) | ✅ Приехало |
 
 ## Этап 2. Обратная связь и триггеры
 
@@ -22,7 +22,6 @@
 | Микросхема                                                                                                   | Кол-во | Назначение        | Статус     |
 |--------------------------------------------------------------------------------------------------------------|-------:|-------------------|------------|
 | [74HC74](https://www.chipdip.ru/product/sn74hc74n-dvoynoy-trigger-d-tipa-dip-14-texas-instruments-553442575) |      4 | Двойной D-триггер | ⬜ Заказано |
-
 
 ## Этап 3. Память, управление и шины
 

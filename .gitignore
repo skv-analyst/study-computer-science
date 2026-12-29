@@ -1,2 +1,53 @@
-.idea/
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# uv / локальные окружения
+.python-version.local
+
+# C / C++
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# macOS
 .DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Zensical generated site
+/site/
+/.cache/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+secrets/

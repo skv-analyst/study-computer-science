@@ -1,0 +1,39 @@
+[project]
+site_name = "Study Computer Science"
+site_description = "Личные учебные конспекты и практические проекты"
+site_author = "Константин Самсонов"
+docs_dir = "docs"
+site_dir = "site"
+
+site_url = "https://skv-analyst.github.io/study-computer-science/"
+repo_url = "https://github.com/skv-analyst/study-computer-science"
+nav = [
+  { "Главная" = "index.md" },
+  { "Код. Чарльз Петцольд" = [
+    { "О книге" = "computer-science/code/index.md" },
+    { "Список покупок" = "computer-science/code/01-components.md" },
+    { "Логические вентили" = "computer-science/code/02-logic-gates.md" },
+    { "???" = "computer-science/code/computer-building.md" },
+
+  ] },
+]
+
+[project.theme]
+language = "ru"
+features = [
+  "navigation.indexes",
+  "search.highlight",
+  "content.code.copy",
+]
+
+[project.markdown_extensions]
+admonition = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
+pymdownx.tabbed = { alternate_style = true }
+attr_list = {}
+tables = {}
+footnotes = {}
+
+[project.markdown_extensions.toc]
+permalink = true
