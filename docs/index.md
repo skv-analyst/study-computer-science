@@ -14,4 +14,4 @@ hide:
 
 ## Темы
 
-- [«Код» Чарльза Петцольда](computer-science/code/index.md)
+- [«Код» Чарльза Петцольда](computer-science/01-book-petzold-code/index.md)
